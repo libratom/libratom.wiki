@@ -1,4 +1,4 @@
-[[/images/hackathon/hackathon2020-300x300.png]]
+[[/images/posts/ratom-bar-300x60.jpg]]
 
 ## RATOM Hackathon 2020
 
@@ -7,6 +7,8 @@ The RATOM Project is hosting it’s first hackathon on October 19-21, 2020. This
 RATOM Hackathon 2020 will kick off at 11am EST on October 19 with a virtual meet-and-greet for participants. Follow the details link below to register and find out more!
 
 ## Details
+
+[[/images/hackathon/hackathon2020-300x300.png]]
 
 **RATOM Hackathon 2020 – Email Processing Tools, Scripts, and Workflows for Archives**
 
