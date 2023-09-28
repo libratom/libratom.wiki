@@ -6,11 +6,13 @@ These include identifying and reporting on entities present within emails and em
 
 ## Processing email collections with libratom:
 
+**Core library, CLI application, and demonstration notebooks:**
+
 [https://github.com/libratom/libratom](https://github.com/libratom/libratom)
 
 [https://github.com/libratom/ratom-notebooks](https://github.com/libratom/ratom-notebooks)
 
-Selection and appraisal web application:
+**Selection and appraisal web application:**
 
 [https://github.com/StateArchivesOfNorthCarolina/ratom-deploy](https://github.com/StateArchivesOfNorthCarolina/ratom-deploy)
 
