@@ -1,9 +1,13 @@
+[[/images/ml4arc/ratom-bar-300x60.jpg]]
+
 ## ML4ARC
 
 ml4arc – Machine Learning, Deep Learning, and Natural Language Processing Applications in Archives
 The RATOM Project hosted its first “ML4ARC – Machine Learning, Deep Learning, and Natural Language Processing Applications in Archives” event on July 26, 2019, at the Pleasants Room of Wilson Library on the campus of UNC Chapel Hill. The event focused on applications of machine learning, deep learning, and natural language processing to support use, access, and analysis of digital primary source materials. The day included a series of talks by internationally-recognized experts, followed by a set of participant-driven discussions.
 
 ## ML4ARC 2019 Details
+
+[[/images/ml4arc/ml4arc_announcement4-300x300.png]]
 
 ml4arc – Machine Learning, Deep Learning, and Natural Language Processing Applications in Archives
 
