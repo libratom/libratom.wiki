@@ -14,7 +14,7 @@ Selection and appraisal web application:
 
 [https://github.com/StateArchivesOfNorthCarolina/ratom-deploy](https://github.com/StateArchivesOfNorthCarolina/ratom-deploy)
 
-(additional repositories at [ratom-server](https://github.com/StateArchivesOfNorthCarolina/ratom-server) and [ratom-web](https://github.com/StateArchivesOfNorthCarolina/ratom-web)
+Additional repositories at [ratom-server](https://github.com/StateArchivesOfNorthCarolina/ratom-server) and [ratom-web](https://github.com/StateArchivesOfNorthCarolina/ratom-web)
 
 ## Development and Funding
 
