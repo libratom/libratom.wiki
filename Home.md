@@ -1,4 +1,4 @@
-[/images/logots/cropped-RATOM_Vector_Logo_v1_300dpi.png]
+[[/images/logos/cropped-RATOM_Vector_Logo_v1_300dpi.png]]
 
 ## About
 
