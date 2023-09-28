@@ -16,4 +16,6 @@ Selection and appraisal web application:
 
 (additional repositories at [ratom-server](https://github.com/StateArchivesOfNorthCarolina/ratom-server) and [ratom-web](https://github.com/StateArchivesOfNorthCarolina/ratom-web)
 
-RATOM is funded by a grant from the Andrew W. Mellon Foundation (grant reference number [1802-05537](http://grants/)).
+## Development and Funding
+
+The RATOM project is a product of the RATOM team at the School of Information and Library and Information Science at the University of North Carolina at Chapel Hill. Initial funding for RATOM was provided by a grant from the Andrew W. Mellon Foundation (grant reference number [https://www.mellon.org/grant-details/selection-and-appraisal-of-email-for-preservation-20444943](https://www.mellon.org/grant-details/selection-and-appraisal-of-email-for-preservation-20444943).
