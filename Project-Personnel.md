@@ -32,7 +32,7 @@ Kam is interested in interdisciplinary approaches that combine technologies and 
 
 Antoine is a full-stack engineer with experience in open source and SaaS development. He was previously a member of the iRODS development team at the San Diego Supercomputer Center and later at the Renaissance Computing Institute in Chapel Hill, NC. He was a back-end engineer at Teamworks Innovations, a sports management startup based in Durham, NC. Antoine holds a degree in Applied Mathematics and Computer Science from the University of Paris-Dauphine.
 
-[[/images/personnel/IMG_4274-281x300.jpg]]
+[[/images/personnel/Kinder-150x141.jpg]]
 
 **Eliscia Kinder – Project Manager (Year 2), UNC SILS**
 
