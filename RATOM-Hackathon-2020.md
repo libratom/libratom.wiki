@@ -1,3 +1,5 @@
+[[/images/hackathon/hackathon2020-300x300.png]]
+
 ## RATOM Hackathon 2020
 
 The RATOM Project is hosting it’s first hackathon on October 19-21, 2020. This is a free virtual event focused on prototyping new features to help RATOM tools better serve community needs, demonstrating new ways to automate email processing workflows, and showcasing new ideas.
