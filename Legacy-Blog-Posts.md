@@ -32,6 +32,8 @@ If you have any questions please feel free to [contact us](mailto:ratom@protonma
 
 **RATOM Hackathon 2020: Email Processing Tools, Scripts, and Workflows for Archives** (Originally published October 28,2020)
 
+[[/images/posts/ratom-bar-300x60.jpg]]
+
 As the current iteration of the RATOM project is coming to a close, our team wanted to provide an opportunity to foster community engagement with the software and its surrounding work. During October 19-21, 2020, we [hosted a hackathon](https://ratom.web.unc.edu/ratom-hackathon-2020-details/) to encourage community members to explore the software across three lightly scheduled and loosely structured days. The intent was to dedicate time and digital space for participants to interact with RATOM amongst fellow archival workers and with the guidance of our team.
 
 We provided recommended topics for those interested in the project, including CLI and scripting, the RATOM web tool, and workflow or prototype development. Work and discussions largely took place on designated Slack channels and during a check-in Zoom session. RATOM’s Technical Lead, Kam Woods, led the hackathon’s opening kick-off meeting and provided reference materials about the software, installations guides, and sample data sets for participants to use. RATOM Software Engineer Antoine de Torcy, Co-PI Camille Tyndall Watson, and Investigator Jamie Patrick-Burns worked with hackathon participants, fielding a range of software usability questions and providing firsthand technical and archival expertise.
@@ -133,6 +135,8 @@ Office 7: Birds of a Feather Group: Machine Learning and Natural Language Proces
 Conference Schedule: https://bpexchange.wordpress.com/2019-conference/2019-schedule/
 
 **Save the Date ML4ARC** (Originally published April 11, 2019)
+
+[[/images/posts/ml4arc_announcement4-300x300.png]]
 
 The RATOM Project will host “ml4arc – Machine Learning, Deep Learning, and Natural Language Processing Applications in Archives” July 26, 2019, from 9 a.m.-5 p.m. at Wilson Library, Pleasants Room on the campus of UNC Chapel Hill. The event will focus on applications of machine learning, deep learning, and natural language processing to support use, access, and analysis of digital primary source materials.
 
