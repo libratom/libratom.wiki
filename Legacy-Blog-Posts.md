@@ -22,6 +22,8 @@ Our current testing indicates that at this stage the core library and support CL
 
 **Registration open for RATOM Webinar: February 2021 Application and Development Updates** (Originally published February 10, 2021)
 
+[[/images/posts/RATOM_Webinar-Flyer_2021-02-19-768x1024.png]]
+
 The RATOM Project is hosting a webinar on February 19, 2021 at 11:00am EST. This is a free event focused on recent updates to the RATOM software and its applications for an array of email archiving tasks.
 
 [Click here to register](https://forms.gle/CLKR8B5zkprz2wGQ9)
