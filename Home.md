@@ -1,3 +1,5 @@
+[/images/logots/cropped-RATOM_Vector_Logo_v1_300dpi.png]
+
 ## About
 
 The Review, Appraisal, and Triage of Mail (RATOM) project is developing software to assist archives and other collecting organizations with email analysis, selection, and appraisal tasks.  The project extends the email processing capabilities currently present in the TOMES software and BitCurator environment, developing additional modules for these tools along with select standalone software to support more advanced workflows.
