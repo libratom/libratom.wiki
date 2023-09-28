@@ -2,7 +2,7 @@
 
 A selection of presentations, workshops, webcasts, and other community events where RATOM activities have been featured:
 
-**2020**
+_**2020**_
 
 **RATOM August Update** (August 6, 2020)
 “General Review of Project Updates” ([Slides](http://bit.ly/ratom-august-2020))
@@ -19,7 +19,7 @@ A selection of presentations, workshops, webcasts, and other community events wh
 **COPPUL (Council of Prairie and Pacific University Libraries)** Webinar (March 31, 2020)
 “Review, Appraisal, and Triage of Mail Project” ([Slides](http://bit.ly/ratom-coppul))
 
-**2019**
+_**2019**_
 
 **Open Preservation Foundation Webcast** (November 13, 2019)
 “Review, Appraisal, and Triage of Mail Project” ([Slides](http://bit.ly/ratomopf2019)) ([OPF link and member recording](https://openpreservation.org/event/review-appraisal-and-triage-of-mail/))
